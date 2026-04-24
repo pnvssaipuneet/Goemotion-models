@@ -1,0 +1,1 @@
+{"caption": "Macro-F1 vs global threshold", "description": "Line plot showing macro-average F1 for all 5 models as a function of a single global threshold (0.05\u20130.95). Demonstrates that a global threshold of ~0.25\u20130.35 beats the default 0.5 as a practical middle-ground strategy."}
